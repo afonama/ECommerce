@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumix - Cart</title>
+  <link rel="stylesheet" href="ECommerce.css" />
+</head>
+<body>
+  <!-- Header -->
+<header class="navbar">
+  <div class="logo">Lumix</div>
+  <nav class="nav-links" id="navLinks">
+    <ul>
+      <li><a href="ECommerce.html" class="active">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="cart.html">Cart</a></li>
+    </ul>
+  </nav>
+  <div class="menu-toggle" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</header>
+
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h2>Your Shopping Cart</h2>
+    <p>Review your selected items before proceeding to checkout.</p>
+  </div>
+
+  <!-- Cart Section -->
+  <section>
+    <div class="cart-container" id="cartContainer">
+      <!-- Items will be loaded dynamically -->
+    </div>
+
+    <div class="cart-total" id="cartTotal"></div>
+
+    <div style="text-align: center; margin-top: 40px;">
+      <button class="submit" id="checkoutBtn">Proceed to Checkout</button>
+      <button class="submit" style="background:#ff4d4d;" id="clearCartBtn">Clear Cart</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Lumix. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Load Cart Items
+    function loadCart() {
+      const cartContainer = document.getElementById("cartContainer");
+      const cartTotal = document.getElementById("cartTotal");
+      const cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+      if (cart.length === 0) {
+        cartContainer.innerHTML = "<p>Your cart is empty. Visit the <a href='shop.html'>Shop</a> to add items!</p>";
+        cartTotal.textContent = "";
+        return;
+      }
+
+      let total = 0;
+      cartContainer.innerHTML = cart
+        .map((item, index) => {
+          total += item.price;
+          return `
+            <div class="cart-item">
+              <div>
+                <h4>${item.name}</h4>
+                <p>₦${item.price.toLocaleString()}</p>
+              </div>
+              <button onclick="removeItem(${index})" class="submit" style="background:#ff4d4d;padding:8px 15px;">Remove</button>
+            </div>`;
+        })
+        .join("");
+
+      cartTotal.textContent = `Total: ₦${total.toLocaleString()}`;
+    }
+
+    // Remove item
+    function removeItem(index) {
+      const cart = JSON.parse(localStorage.getItem("cart")) || [];
+      cart.splice(index, 1);
+      localStorage.setItem("cart", JSON.stringify(cart));
+      loadCart();
+    }
+
+    // Clear entire cart
+    document.getElementById("clearCartBtn").addEventListener("click", () => {
+      if (confirm("Are you sure you want to clear your cart?")) {
+        localStorage.removeItem("cart");
+        loadCart();
+      }
+    });
+
+    // Checkout simulation
+    document.getElementById("checkoutBtn").addEventListener("click", () => {
+      const cart = JSON.parse(localStorage.getItem("cart")) || [];
+      if (cart.length === 0) {
+        alert("Your cart is empty!");
+        return;
+      }
+      alert("Checkout complete! Thank you for shopping with Lumix.");
+      localStorage.removeItem("cart");
+      loadCart();
+    });
+
+    document.addEventListener("DOMContentLoaded", loadCart);
+  </script>
+</body>
+</html>

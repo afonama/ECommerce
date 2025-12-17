@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Lumix — Shop</title>
+  <link rel="stylesheet" href="ECommerce.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="index.html">
+        <div class="logo">LX</div>
+        <div><h1>Lumix</h1><div style="font-size:12px;color:var(--muted)">The Shop</div></div>
+      </a>
+      <div class="header-right">
+        <nav class="nav">
+          <a href="ECommerce.html">Home</a>
+          <a href="shop.html" class="active">Shop</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+
+        </nav>
+        <button class="mobile-toggle">Menu</button>
+        <a class="cta" href="Cart.html">Cart <span class="cart-badge" style="display:none;background:#ff7b7b;padding:4px 8px;border-radius:8px;margin-left:8px;font-weight:700;color:#000">0</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" style="grid-template-columns:1fr">
+        <div class="hero-card">
+          <h2>Shop — Curated Collection</h2>
+          <p>Everything in our shop is carefully selected and crafted to be beautiful and durable. Browse below or use the quick filters to find what you love.</p>
+        </div>
+      </section>
+
+      <section style="margin-top:18px">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div style="color:var(--muted)">Showing <strong>12</strong> items</div>
+          <div style="display:flex;gap:8px">
+            <button class="btn ghost">Sort: Popular</button>
+            <button class="btn ghost">Filter</button>
+          </div>
+        </div>
+
+        <div class="products" style="margin-top:14px">
+          <!-- Repeated product cards (12 total shown compactly) -->
+          <!-- Product example repeat -->
+          <div class="card" data-id="s1">
+            <div class="card-top">
+              <div class="name">Lumen Desk Lamp</div>
+              <div class="price" data-price="45.00">NGN 45,000</div>
+            </div>
+            <div class="desc">Minimal lamp with warm LED and dimmer switch.</div>
+            <div class="actions">
+              <button class="btn add-cart">Add to cart</button>
+              <button class="btn ghost">View</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="s2">
+            <div class="card-top">
+              <div class="name">Aurora Throw</div>
+              <div class="price" data-price="30.00">NGN 30,000</div>
+            </div>
+            <div class="desc">Woven throw with subtle texture.</div>
+            <div class="actions">
+              <button class="btn add-cart">Add to cart</button>
+              <button class="btn ghost">View</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="s3">
+            <div class="card-top">
+              <div class="name">Galactic Mug</div>
+              <div class="price" data-price="8.50">NGN 8,500</div>
+            </div>
+            <div class="desc">Reactive-glaze ceramic mug.</div>
+            <div class="actions">
+              <button class="btn add-cart">Add to cart</button>
+              <button class="btn ghost">View</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="s4">
+            <div class="card-top">
+              <div class="name">Lumix Candle Set</div>
+              <div class="price" data-price="12.00">NGN 12,000</div>
+            </div>
+            <div class="desc">Set of three aroma candles.</div>
+            <div class="actions">
+              <button class="btn add-cart">Add to cart</button>
+              <button class="btn ghost">View</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="s5">
+            <div class="card-top">
+              <div class="name">Horizon Tray</div>
+              <div class="price" data-price="20.00">NGN 20,000</div>
+            </div>
+            <div class="desc">Oak serving tray with minimal inlay.</div>
+            <div class="actions">
+              <button class="btn add-cart">Add to cart</button>
+              <button class="btn ghost">View</button>
+            </div>
+          </div>
+
+          <div class="card" data-id="s6">
+            <div class="card-top">
+              <div class="name">Nocturne Pillow</div>
+              <div class="price" data-price="15.00">NGN 15,000</div>
+            </div>
+            <div class="desc">Textured pillow with removable cover.</div>
+            <div class="actions">
+              <button class="btn add-cart">Add to cart</button>
+              <button class="btn ghost">View</button>
+            </div>
+          </div>
+
+          <!-- duplicate more where needed -->
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      © <strong>Lumix</strong> • Beautiful objects & design
+    </footer>
+  </div>
+
+  <script src="ECommerce.js"></script>
+</body>
+</html>

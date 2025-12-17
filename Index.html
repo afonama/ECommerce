@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Lumix — Home</title>
+  <link rel="stylesheet" href="ECommerce.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="index.html">
+        <div class="logo">LX</div>
+        <div><h1>Lumix</h1><div style="font-size:12px;color:var(--muted)">Design & Boutique Shop</div></div>
+      </a>
+      <div class="header-right">
+        <nav class="nav">
+          <a href="index.html" class="active">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="mobile-toggle">Menu</button>
+        <a class="cta" href="shop.html">Shop Now</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <h2>Welcome to Lumix — Crafted for Curiosity</h2>
+          <p>We design tasteful goods and digital experiences that feel premium and stay approachable. Explore our collections of home goods, accessories, and exclusive Lumix drops.</p>
+          <a href="shop.html" class="cta">Explore Collection →</a>
+
+          <div class="features">
+            <div class="feature"><div class="icon">⚡</div><div><strong>Fast Delivery</strong><div style="color:var(--muted);font-size:13px">Speedy shipping across the nation</div></div></div>
+            <div class="feature"><div class="icon">🔒</div><div><strong>Secure Checkout</strong><div style="color:var(--muted);font-size:13px">Safe payments & encrypted data</div></div></div>
+            <div class="feature"><div class="icon">✨</div><div><strong>Signature Design</strong><div style="color:var(--muted);font-size:13px">Thoughtful quality & premium finishes</div></div></div>
+            <div class="feature"><div class="icon">📦</div><div><strong>Eco Packaging</strong><div style="color:var(--muted);font-size:13px">Sustainable & recyclable</div></div></div>
+          </div>
+        </div>
+
+        <aside class="showcase">
+          <div class="small-card">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div class="tag">New Drop</div>
+                <div style="font-weight:800;font-size:16px;margin-top:8px">Lumix Candle Set</div>
+                <div style="color:var(--muted);margin-top:6px">Hand-poured aroma collection</div>
+              </div>
+              <div style="text-align:right">
+                <div class="price" data-price="12.00">NGN 12,000</div>
+                <div style="font-size:12px;color:var(--muted);margin-top:6px">Limited</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:12px">
+              <button class="btn add-cart">Add to cart</button>
+              <button class="btn ghost">Details</button>
+            </div>
+          </div>
+
+          <div class="small-card product-preview">
+            <div class="thumb">PG</div>
+            <div style="flex:1">
+              <div style="font-weight:800">Galactic Mug</div>
+              <div style="color:var(--muted);font-size:13px;margin-top:4px">Ceramic — midnight glaze</div>
+            </div>
+            <div style="text-align:right">
+              <div class="price" data-price="8.50">NGN 8,500</div>
+              <div class="tag" style="margin-top:8px">Best seller</div>
+            </div>
+          </div>
+
+          <div class="small-card">
+            <div style="display:flex;align-items:center;gap:12px">
+              <div style="width:44px;height:44px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#554dff);display:flex;align-items:center;justify-content:center;font-weight:800">★</div>
+              <div>
+                <div style="font-weight:800">The Lumix Edit</div>
+                <div style="color:var(--muted);font-size:13px">Curated products for modern spaces</div>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+      </section>
+
+      <section>
+        <h3 style="margin-bottom:12px">Featured Products</h3>
+        <div class="products">
+          <!-- Card 1 -->
+          <div class="card" data-id="p1">
+            <div class="card-top">
+              <div class="name">Lumen Desk Lamp</div>
+              <div class="price" data-price="45.00">NGN 45,000</div>
+            </div>
+            <div class="desc">Minimal desk lamp with warm LED and dimmer.</div>
+            <div class="actions">
+              <button class="btn add-cart">Add to cart</button>
+              <button class="btn ghost">Preview</button>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="card" data-id="p2">
+            <div class="card-top">
+              <div class="name">Aurora Throw</div>
+              <div class="price" data-price="30.00">NGN 30,000</div>
+            </div>
+            <div class="desc">Soft woven throw for cozy evenings.</div>
+            <div class="actions">
+              <button class="btn add-cart">Add to cart</button>
+              <button class="btn ghost">Preview</button>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="card" data-id="p3">
+            <div class="card-top">
+              <div class="name">Galactic Mug</div>
+              <div class="price" data-price="8.50">NGN 8,500</div>
+            </div>
+            <div class="desc">Ceramic mug with midnight reactive glaze.</div>
+            <div class="actions">
+              <button class="btn add-cart">Add to cart</button>
+              <button class="btn ghost">Preview</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      © <strong>Lumix</strong> • Crafted with care — <a href="about.html" style="color:var(--muted);text-decoration:none">About us</a>
+    </footer>
+  </div>
+
+  <script src="ECommerce.js"></script>
+</body>
+</html>

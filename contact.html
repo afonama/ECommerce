@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Contact — Lumix</title>
+  <link rel="stylesheet" href="ECommerce.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="index.html">
+        <div class="logo">LX</div>
+        <div><h1>Lumix</h1><div style="font-size:12px;color:var(--muted)">Contact</div></div>
+      </a>
+      <div class="header-right">
+        <nav class="nav">
+          <a href="ECommerce.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+        <button class="mobile-toggle">Menu</button>
+        <a class="cta" href="shop.html">Shop</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="contact-grid">
+        <div>
+          <div class="contact-form" style="margin-bottom:14px">
+            <h2>Contact Us</h2>
+            <p style="color:var(--muted);margin-top:8px">For inquiries, feedback, or wholesale requests — send us a message below.</p>
+            <form id="contact-form" style="margin-top:12px">
+              <div class="field">
+                <label style="font-weight:700">Full name</label>
+                <input class="input" name="name" type="text" placeholder="Your full name">
+              </div>
+
+              <div class="field">
+                <label style="font-weight:700">Email</label>
+                <input class="input" name="email" type="email" placeholder="you@domain.com">
+              </div>
+
+              <div class="field">
+                <label style="font-weight:700">Details (Order number / Topic)</label>
+                <input class="input" name="details" type="text" placeholder="Order #, product, or topic">
+              </div>
+
+              <div class="field">
+                <label style="font-weight:700">Your message & feedback</label>
+                <textarea name="message" placeholder="Write your message, suggestions, or feedback here..."></textarea>
+              </div>
+
+              <div style="display:flex;gap:8px;align-items:center">
+                <button class="btn" type="submit">Send Feedback</button>
+                <button class="btn ghost" type="button" onclick="window.location='mailto:hello@lumix.example'">Email Us</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="small-info">
+            <strong>How we use your feedback</strong>
+            <p style="color:var(--muted);margin-top:8px">We read every message and use it to improve products, clarify policies, or respond about orders. If you include an email we will reply within 2 business days.</p>
+          </div>
+        </div>
+
+        <aside>
+          <div class="about-card">
+            <h3>Visit & Contact Details</h3>
+            <p style="color:var(--muted);margin-top:8px">Lumix Studio<br>12 Crescent Lane<br>Lagos, Nigeria</p>
+            <p style="color:var(--muted);margin-top:6px"><strong>Email:</strong> hello@lumix.example<br><strong>Phone:</strong> +234 800 LUMIX</p>
+            <div style="margin-top:12px">
+              <h4 style="margin:0 0 8px 0">Hours</h4>
+              <div style="color:var(--muted)">Mon — Fri: 9am — 6pm<br>Sat: 10am — 4pm</div>
+            </div>
+          </div>
+
+          <div style="height:18px"></div>
+
+          <div class="about-card">
+            <h4 style="margin:0 0 8px 0">Frequently Asked</h4>
+            <div style="color:var(--muted);font-size:14px">
+              <strong>Shipping</strong><div style="margin-bottom:8px">We ship nationwide with tracking on all orders above NGN 5,000.</div>
+              <strong>Returns</strong><div>30-day return policy from delivery date.</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <strong>Lumix</strong> • Thanks for reaching out — we read every message.
+    </footer>
+  </div>
+
+  <script src="ECommerce.js"></script>
+</body>
+</html>
